@@ -1,0 +1,20 @@
+class CalculateArea {
+     void calculatearea(int r) {
+        double area = 3.14 * r * r;
+        System.out.println("Area of circle: " + area);
+     }
+     void calculatearea(int l, int w) {
+        int area = l * w;
+        System.out.println("Area of rectangle: " + area);
+     }
+     void calculatearea(float b, float h) {
+        double area = 0.5 * b * h;
+        System.out.println("Area of triangle: " + area);
+     }
+     public static void main(String[] args) {
+        CalculateArea ca = new CalculateArea();
+        ca.calculatearea(5);
+        ca.calculatearea(4, 6);
+        ca.calculatearea(3.0f, 4.0f);
+     }
+}
